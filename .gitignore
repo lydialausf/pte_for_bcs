@@ -34,8 +34,8 @@ migrate_working_dir/
 /coverage/
 
 # Ignore backend environment files
-/backend/.env
-/backend/.env*
+backend/.env
+backend/.env*
 
 
 # Symbolication related
