@@ -1,0 +1,356 @@
+{
+  "questions": [
+    {
+      "section": "For individuals",
+      "title": "1. Broaden people’s horizons / open people’s eyes",
+      "topic": "travelling / reading / studying abroad / museums",
+      "prompt": "Idea: This helps people see new things and think more broadly.",
+      "model": [
+        "Doing (XX) takes people beyond daily life, letting them meet new things they seldom see, like new cultures and ideas.",
+        "These new things break people’s limited thinking and help them see the world from more angles."
+      ],
+      "keywords": [
+        ["beyond daily life", "new things", "cultures", "ideas"],
+        ["limited thinking", "see the world", "more angles"]
+      ],
+      "phraseBank": [
+        "broaden people’s horizons",
+        "open people’s eyes",
+        "beyond daily life",
+        "see the world from more angles"
+      ]
+    },
+    {
+      "section": "For individuals",
+      "title": "2. Improve people’s mental health",
+      "topic": "sports / music / hobbies / travelling",
+      "prompt": "Idea: This helps people relax and feel better mentally.",
+      "model": [
+        "Doing (XX) lets people step away from work or study pressure, giving their minds a chance to relax.",
+        "When people feel relaxed, they are less likely to feel tired or anxious, which lifts their mood."
+      ],
+      "keywords": [
+        ["step away", "pressure", "relax"],
+        ["relaxed", "tired", "anxious", "mood"]
+      ],
+      "phraseBank": [
+        "step away from pressure",
+        "give their minds a chance to relax",
+        "feel tired or anxious",
+        "lift their mood"
+      ]
+    },
+    {
+      "section": "For individuals",
+      "title": "3. Weaken people’s mental health",
+      "topic": "too much homework / long working hours / pressure",
+      "prompt": "Idea: This creates extra pressure and makes people feel worse mentally.",
+      "model": [
+        "Doing (XX) forces people to take on extra study or work pressure, leaving their minds little chance to relax.",
+        "When people cannot relax, they are more likely to feel anxious or tired, which drags down their mood."
+      ],
+      "keywords": [
+        ["extra", "pressure", "relax"],
+        ["anxious", "tired", "mood"]
+      ],
+      "phraseBank": [
+        "take on extra pressure",
+        "little chance to relax",
+        "feel anxious or tired",
+        "drag down their mood"
+      ]
+    },
+    {
+      "section": "For individuals",
+      "title": "4. Establish people’s social networks",
+      "topic": "team sports / volunteer work / group activities",
+      "prompt": "Idea: This helps people meet others and build relationships.",
+      "model": [
+        "Doing (XX) creates chances to meet others, since it often involves working together or sharing experience, like discussing tasks or talking about fun parts.",
+        "These shared moments give people common topics, making it easier to start conversations and build connections."
+      ],
+      "keywords": [
+        ["meet others", "working together", "sharing experience"],
+        ["common topics", "conversations", "connections"]
+      ],
+      "phraseBank": [
+        "create chances to meet others",
+        "sharing experience",
+        "common topics",
+        "build connections"
+      ]
+    },
+    {
+      "section": "For individuals",
+      "title": "5. Improve people’s career competitiveness in employment",
+      "topic": "higher education / AI skills / work experience",
+      "prompt": "Idea: This helps people gain skills and become more competitive at work.",
+      "model": [
+        "Doing (XX) helps people gain unique skills like problem-solving skills, creativity skills and critical-thinking skills that many job seekers lack.",
+        "These unique skills make people stand out when applying for jobs, as employers often value candidates with extra advantages."
+      ],
+      "keywords": [
+        ["unique skills", "problem-solving", "creativity", "critical-thinking"],
+        ["stand out", "applying for jobs", "employers", "advantages"]
+      ],
+      "phraseBank": [
+        "gain unique skills",
+        "many job seekers lack",
+        "stand out when applying for jobs",
+        "extra advantages"
+      ]
+    },
+    {
+      "section": "For society",
+      "title": "6. Boost economic growth",
+      "topic": "public transport / tourism / shopping malls / infrastructure",
+      "prompt": "Idea: This creates jobs, attracts investment, and improves the economy.",
+      "model": [
+        "Investing in (XX) helps build better infrastructure, which creates many jobs and attracts more investment.",
+        "This allows the local economy to grow fast and provides people with higher incomes.",
+        "As a result, everyone can enjoy better public services and have a much more comfortable life."
+      ],
+      "keywords": [
+        ["infrastructure", "jobs", "investment"],
+        ["local economy", "grow", "higher incomes"],
+        ["public services", "comfortable life"]
+      ],
+      "phraseBank": [
+        "boost economic growth",
+        "build better infrastructure",
+        "create many jobs",
+        "attract more investment",
+        "better public services"
+      ]
+    },
+    {
+      "section": "For society",
+      "title": "7. Increase the financial burden",
+      "topic": "space exploration / restoration / free public services",
+      "prompt": "Idea: Spending too much money may leave less money for other important areas.",
+      "model": [
+        "Spending too much money on (XX) puts great financial pressure on the government’s limited budget.",
+        "This means there is less money left for other important areas like schools and hospitals.",
+        "Consequently, it leads to an unfair distribution of resources and affects the development of the whole society."
+      ],
+      "keywords": [
+        ["financial pressure", "government", "budget"],
+        ["less money", "schools", "hospitals"],
+        ["unfair distribution", "resources", "society"]
+      ],
+      "phraseBank": [
+        "increase the financial burden",
+        "limited budget",
+        "less money left",
+        "unfair distribution of resources"
+      ]
+    },
+    {
+      "section": "For society",
+      "title": "8. Harm cultural identity",
+      "topic": "globalisation / modern buildings / foreign media",
+      "prompt": "Idea: This may make cultures look similar and weaken local traditions.",
+      "model": [
+        "The rise of (XX) often makes different cultures look the same, causing local traditions to lose their unique features.",
+        "Without these traditions, local people may gradually lose their sense of belonging.",
+        "They might feel like strangers in their own community because everything looks so similar and modern."
+      ],
+      "keywords": [
+        ["cultures", "same", "traditions", "unique"],
+        ["traditions", "sense of belonging"],
+        ["strangers", "community", "similar", "modern"]
+      ],
+      "phraseBank": [
+        "harm cultural identity",
+        "lose unique features",
+        "sense of belonging",
+        "feel like strangers"
+      ]
+    },
+    {
+      "section": "For society",
+      "title": "9. Enhance daily convenience",
+      "topic": "technology / public transport / online shopping",
+      "prompt": "Idea: This makes daily life easier and saves time and energy.",
+      "model": [
+        "Using (XX) makes daily life much more convenient and helps people save a lot of time and energy.",
+        "This high level of efficiency improves their overall experiences and makes them feel more satisfied."
+      ],
+      "keywords": [
+        ["convenient", "save", "time", "energy"],
+        ["efficiency", "experiences", "satisfied"]
+      ],
+      "phraseBank": [
+        "enhance daily convenience",
+        "save time and energy",
+        "high level of efficiency",
+        "overall experiences"
+      ]
+    },
+    {
+      "section": "For society",
+      "title": "10. Build people’s sense of responsibility",
+      "topic": "volunteer work / environmental protection / community service",
+      "prompt": "Idea: This makes people care more about others and the community.",
+      "model": [
+        "(XX) helps people realize that they are part of a bigger community, not just living for themselves.",
+        "This makes them start to care about how their actions affect others.",
+        "Over time, people become more willing to look out for others and contribute to the community, which makes society a much better place to live in."
+      ],
+      "keywords": [
+        ["bigger community", "not just", "themselves"],
+        ["care", "actions", "affect others"],
+        ["look out for others", "contribute", "community"]
+      ],
+      "phraseBank": [
+        "sense of responsibility",
+        "part of a bigger community",
+        "affect others",
+        "contribute to the community"
+      ]
+    },
+    {
+      "section": "For society",
+      "title": "11. Regulate human behaviour and ensure social safety",
+      "topic": "strict laws / school rules / parents’ responsibility",
+      "prompt": "Idea: Rules or laws stop bad behaviour and maintain order.",
+      "model": [
+        "(XX) acts as a strict warning that prevents people from engaging in harmful activities.",
+        "Since individuals fear legal punishments, they are likely to think twice and follow social rules, which helps maintain a safe and orderly society."
+      ],
+      "keywords": [
+        ["strict warning", "prevents", "harmful activities"],
+        ["legal punishments", "think twice", "social rules", "safe", "orderly"]
+      ],
+      "phraseBank": [
+        "regulate human behaviour",
+        "ensure social safety",
+        "strict warning",
+        "think twice",
+        "safe and orderly society"
+      ]
+    },
+    {
+      "section": "Paragraph expansion",
+      "title": "12. Data expansion",
+      "topic": "any positive topic",
+      "prompt": "Idea: Use data or research to support your point.",
+      "model": [
+        "This can be established by a study published by Oxford University, which states that (XX) has helped over 56% of people solve key problems of (XX).",
+        "The study also adds that this positive impact further leads to better personal lives, educational progress, company development, or social stability."
+      ],
+      "keywords": [
+        ["study", "Oxford University", "56%", "solve key problems"],
+        ["positive impact", "leads to", "progress", "stability"]
+      ],
+      "phraseBank": [
+        "This can be established by a study",
+        "helped over 56% of people",
+        "solve key problems",
+        "this positive impact further leads to"
+      ]
+    },
+    {
+      "section": "Paragraph expansion",
+      "title": "13. Personal example expansion",
+      "topic": "any topic",
+      "prompt": "Idea: Use your friend or your own experience to expand the paragraph.",
+      "model": [
+        "Based on my own experience, one of my friends once struggled with (XX).",
+        "After experiencing (XX), she noticed clear positive changes, such as better personal lives, educational progress, or career success.",
+        "This made me realize how beneficial (XX) can be in daily life, learning, or social stability."
+      ],
+      "keywords": [
+        ["based on my own experience", "friend", "struggled"],
+        ["after experiencing", "positive changes"],
+        ["realize", "beneficial"]
+      ],
+      "phraseBank": [
+        "based on my own experience",
+        "once struggled with",
+        "noticed clear positive changes",
+        "how beneficial XX can be"
+      ]
+    },
+    {
+      "section": "Paragraph expansion",
+      "title": "14. Comparison expansion",
+      "topic": "any contrast topic",
+      "prompt": "Idea: Compare a negative side with a better choice.",
+      "model": [
+        "Unlike (XX), which often causes negative effects, (XX) offers practical benefits.",
+        "It not only addresses the problem of (XX) effectively, but also brings positive improvements to better personal lives, educational progress, business development, or social stability."
+      ],
+      "keywords": [
+        ["unlike", "negative effects", "practical benefits"],
+        ["not only", "addresses", "problem", "positive improvements"]
+      ],
+      "phraseBank": [
+        "Unlike XX, which often causes negative effects",
+        "offers practical benefits",
+        "not only addresses the problem",
+        "brings positive improvements"
+      ]
+    },
+    {
+      "section": "Solutions",
+      "title": "15. Policy solution",
+      "topic": "rules / government / school / company",
+      "prompt": "Idea: Clear rules help people know exactly what to do.",
+      "model": [
+        "(XX) needs to make clear rules for target groups to know exactly what to do.",
+        "Such rules stop confusion and let everyone follow the same standard."
+      ],
+      "keywords": [
+        ["clear rules", "target groups", "what to do"],
+        ["stop confusion", "same standard"]
+      ],
+      "phraseBank": [
+        "make clear rules",
+        "know exactly what to do",
+        "stop confusion",
+        "follow the same standard"
+      ]
+    },
+    {
+      "section": "Solutions",
+      "title": "16. Supervision solution",
+      "topic": "school policy / workplace rules / government measures",
+      "prompt": "Idea: Regular checking helps find problems and keep measures effective.",
+      "model": [
+        "(XX) needs to check the situation of (XX) regularly, allowing suggestions and measures in time.",
+        "This helps find unreasonable rules fast and keeps measures effective."
+      ],
+      "keywords": [
+        ["check", "situation", "regularly"],
+        ["unreasonable rules", "fast", "effective"]
+      ],
+      "phraseBank": [
+        "check the situation regularly",
+        "allow suggestions and measures",
+        "find unreasonable rules",
+        "keep measures effective"
+      ]
+    },
+    {
+      "section": "Solutions",
+      "title": "17. Promotion solution",
+      "topic": "environment / health / education / safety",
+      "prompt": "Idea: Educational activities encourage people to join actively.",
+      "model": [
+        "(XX) needs to hold educational activities about (XX) through simple ways like posters, short classes and group sharing.",
+        "These activities make people join in actively, rather than simply being forced to do so."
+      ],
+      "keywords": [
+        ["educational activities", "posters", "classes", "sharing"],
+        ["join in actively", "forced"]
+      ],
+      "phraseBank": [
+        "hold educational activities",
+        "simple ways",
+        "group sharing",
+        "join in actively"
+      ]
+    }
+  ]
+}
