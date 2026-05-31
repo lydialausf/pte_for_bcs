@@ -32,7 +32,11 @@ migrate_working_dir/
 .pub/
 /build/
 /coverage/
+
+# Ignore backend environment files
 backend/.env
+backend/.env*
+
 
 # Symbolication related
 app.*.symbols
