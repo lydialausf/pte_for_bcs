@@ -32,7 +32,7 @@ migrate_working_dir/
 .pub/
 /build/
 /coverage/
-.backend/.env
+backend/.env
 
 # Symbolication related
 app.*.symbols
