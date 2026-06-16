@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 import 'grammar_checker_screen.dart';
+import 'sentence_utils.dart';
 
 void main() => runApp(const PtePracticeApp());
 
@@ -143,13 +144,7 @@ class _PracticeHomePageState extends State<PracticeHomePage> {
     });
   }
 
-  String normalize(String text) => text
-      .toLowerCase()
-      .replaceAll(RegExp(r"[’']"), '')
-      .replaceAll(RegExp(r'[.,!?;:()]'), '')
-      .replaceAll(RegExp(r'\bxx\b'), '')
-      .replaceAll(RegExp(r'\s+'), ' ')
-      .trim();
+  String normalize(String text) => normalizeText(text);
 
   List<String> tokens(String text) {
     const stop = {
@@ -467,11 +462,13 @@ class _PracticeHomePageState extends State<PracticeHomePage> {
             controller: controllers[i],
             minLines: 3,
             maxLines: 6,
+            onChanged: (_) => setState(() {}),
             decoration: const InputDecoration(
               hintText: 'Use your own words. Keep the meaning close.',
               border: OutlineInputBorder(),
             ),
           ),
+          _missingWords(i),
           if (r != null) ...[
             const SizedBox(height: 10),
             _score(
@@ -517,6 +514,65 @@ class _PracticeHomePageState extends State<PracticeHomePage> {
             ),
           ],
         ],
+      ),
+    );
+  }
+
+  Widget _missingWords(int i) {
+    final text = controllers[i].text;
+    if (text.trim().isEmpty) return const SizedBox.shrink();
+
+    final missing = findMissingWords(text, q.model[i]);
+    if (missing.isEmpty) {
+      return Padding(
+        padding: const EdgeInsets.only(top: 10),
+        child: Text(
+          'All model words included.',
+          style: TextStyle(
+            color: Colors.green.shade700,
+            fontWeight: FontWeight.bold,
+          ),
+        ),
+      );
+    }
+
+    return Padding(
+      padding: const EdgeInsets.only(top: 10),
+      child: Container(
+        width: double.infinity,
+        padding: const EdgeInsets.all(12),
+        decoration: BoxDecoration(
+          color: const Color(0xFFFEF2F2),
+          borderRadius: BorderRadius.circular(12),
+          border: Border.all(color: const Color(0xFFFECACA)),
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(
+              'Missing words (${missing.length}):',
+              style: TextStyle(
+                fontWeight: FontWeight.bold,
+                color: Colors.red.shade800,
+              ),
+            ),
+            const SizedBox(height: 8),
+            Wrap(
+              spacing: 6,
+              runSpacing: 6,
+              children: missing
+                  .map(
+                    (word) => Chip(
+                      label: Text(word),
+                      backgroundColor: const Color(0xFFFEE2E2),
+                      side: BorderSide(color: Colors.red.shade200),
+                      visualDensity: VisualDensity.compact,
+                    ),
+                  )
+                  .toList(),
+            ),
+          ],
+        ),
       ),
     );
   }

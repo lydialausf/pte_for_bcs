@@ -9,6 +9,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:pte_for_bcs/main.dart';
+import 'package:pte_for_bcs/sentence_utils.dart';
 
 void main() {
   testWidgets('Practice app shows loading indicator while questions load', (
@@ -49,5 +50,35 @@ void main() {
     expect(find.byType(DropdownButtonFormField<int>), findsOneWidget);
     expect(state.currentIndex, 0);
     expect(state.selectedQuestionIndex, 0);
+  });
+
+  test('findMissingWords lists model words not present in user input', () {
+    const model =
+        'Doing (XX) takes people beyond daily life, letting them meet new things they seldom see, like new cultures and ideas.';
+
+    expect(findMissingWords('', model), isEmpty);
+    expect(
+      findMissingWords('Doing XX', model),
+      [
+        'takes',
+        'people',
+        'beyond',
+        'daily',
+        'life',
+        'letting',
+        'them',
+        'meet',
+        'new',
+        'things',
+        'they',
+        'seldom',
+        'see',
+        'like',
+        'cultures',
+        'and',
+        'ideas',
+      ],
+    );
+    expect(findMissingWords(model, model), isEmpty);
   });
 }
