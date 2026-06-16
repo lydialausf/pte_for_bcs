@@ -15,10 +15,13 @@ List<String> findMissingWords(String user, String model) {
 
   final seen = <String>{};
   final missing = <String>[];
-  for (final word in normalizeText(model).split(' ')) {
-    if (word.isEmpty || seen.contains(word)) continue;
-    seen.add(word);
-    if (!hasWord(userNorm, word)) missing.add(word);
+  for (final rawWord in model.split(' ')) {
+    final word = rawWord.trim();
+    if (word.isEmpty) continue;
+    final normalizedWord = normalizeText(word);
+    if (normalizedWord.isEmpty || seen.contains(normalizedWord)) continue;
+    seen.add(normalizedWord);
+    if (!hasWord(userNorm, normalizedWord)) missing.add(word);
   }
   return missing;
 }

@@ -462,7 +462,6 @@ class _PracticeHomePageState extends State<PracticeHomePage> {
             controller: controllers[i],
             minLines: 3,
             maxLines: 6,
-            onChanged: (_) => setState(() {}),
             decoration: const InputDecoration(
               hintText: 'Use your own words. Keep the meaning close.',
               border: OutlineInputBorder(),
@@ -519,6 +518,7 @@ class _PracticeHomePageState extends State<PracticeHomePage> {
   }
 
   Widget _missingWords(int i) {
+    if (results[i] == null) return const SizedBox.shrink();
     final text = controllers[i].text;
     if (text.trim().isEmpty) return const SizedBox.shrink();
 
